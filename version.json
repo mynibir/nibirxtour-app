@@ -1,9 +1,9 @@
 {
-  "version": "1.0.5",
+  "version": "1.1.0",
   "buildNumber": 6,
   "apkUrl": "https://github.com/mynibir/nibirxtour-app/releases/download/NibirXTour/NSTourZone.apk",
   "forceUpdate": false,
-  "isRunning": false,
-  "disabledNote": "We are working to enhance our app. Please stay tune.",
-  "releaseNotes": "Initializing NS Tour Zone 2.0"
+  "isRunning": true,
+  "disabledNote": "",
+  "releaseNotes": "In this version, we have made several improvements and bug fixes to enhance the user experience. Please update to the latest version for the best performance."
 }
